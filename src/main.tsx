@@ -230,7 +230,7 @@ function App() {
               {result.winnerName}
             </h2>
           </div>
-          <p className="result-prize">You've won a <strong>{result.prizeName.toUpperCase()}</strong>!</p>
+          <p className="result-prize">You've won {result.prizeId === grandPrize.id ? 'an' : 'a'} <strong>{result.prizeName.toUpperCase()}</strong>!</p>
           {storageError && <p className="error-banner" role="alert">{storageError}</p>}
           </div>
         </Modal>
